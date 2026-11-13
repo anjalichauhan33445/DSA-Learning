@@ -12,8 +12,8 @@ struct Node *last = NULL;
 
 void create(int arr[], int n){
     if(n == 0){
-    first = NULL;
-    return;
+        first = NULL;
+        return;
         }
     struct Node* t;
     first = (struct Node*)malloc(sizeof(struct Node));

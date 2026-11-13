@@ -19,7 +19,8 @@ This repository contains my implementations of Data Structures and Algorithms co
 - [x] Hashing
 - [x] Trie
 - [x] Dynamic Programming
+- [x] Greedy Algorithms
 
-## Language
+## Languages
 
-- C, Java
+- C, C++, Java
