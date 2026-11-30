@@ -15,8 +15,10 @@ This repository contains my implementations of Data Structures and Algorithms co
 - [x] Trees
 - [x] Binary Heap
 - [x] Sorting
-- [ ] Graphs
-- [ ] Hashing
+- [x] Graphs
+- [x] Hashing
+- [x] Trie
+- [x] Dynamic Programming
 
 ## Language
 
